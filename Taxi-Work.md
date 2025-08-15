@@ -1,6 +1,6 @@
 # 🚕 Taxi Work
 
-Transform your vehicle into a taxi and earn money by providing passenger transport services across the map. The taxi system offers dynamic fare generation, passenger management, and performance-based rewards.
+Transform your vehicle into a taxi and earn money by providing passenger transport services across the map. The taxi system offers dynamic fare generation, modular passenger types, driver ratings, and performance-based rewards.
 
 ## 📱 Getting Started
 
@@ -22,6 +22,7 @@ Transform your vehicle into a taxi and earn money by providing passenger transpo
 - **Minimum Distance**: Dropoff locations are at least **600m** from pickup
 - **Random Intervals**: New job offers every **5-45 seconds** when available
 - **Automatic Fallback**: If no valid dropoff spots, generates random destination 600-2000m away
+ - **Driving Distance**: Initial base fare uses actual route distance between pickup and dropoff
 
 ### Job Flow
 1. **Job Offer**: Receive notification with fare details
@@ -37,6 +38,7 @@ Transform your vehicle into a taxi and earn money by providing passenger transpo
 ```
 Base Fare = Fare Multiplier × $100 × √(Passengers) × Vehicle Multiplier × Distance Multiplier × √(Streak + 1)
 ```
+Applied to actual route distance (km) at the time the job is generated.
 
 ### Fare Components
 
@@ -64,18 +66,29 @@ Base Fare = Fare Multiplier × $100 × √(Passengers) × Vehicle Multiplier × 
 - Builds customer loyalty and repeat business
 - Resets when stopping taxi service or rejecting jobs
 
-### Final Payment Calculation
-```
-Final Payment = Base Fare × (Total Distance in km) × Speed Factor
-```
+### Tips and Final Payment
+At dropoff, payment is based on the initial base fare plus a type-specific tip breakdown.
 
 #### **Speed Factor**
-- **Speed Bonus**: Complete trips faster than suggested speed (18 km/h)
-- **Time Penalty**: Complete trips slower than suggested speed
-- **Formula**: `(Actual Speed - 18) ÷ 18`
-- Displayed as multiplier (e.g., "Speed Bonus: x1.25" or "Time Penalty: x0.85")
+- Used for tips and driver rating only; baseline suggestion is **18 km/h**
+- Passenger types may award a "Speed Bonus" when ahead of pace
+
+#### **Tip Breakdown**
+- Modular, defined by passenger type; always includes at least a speed-related component for standard passengers
+- Tips are shown in the completion screen with a per-line breakdown
 
 ## 👥 Passenger System
+
+### Passenger Types
+Modular passenger types with unique behaviors, fare tiers, tip logic, and driver-rating constraints. Modules auto-load from:
+`lua/ge/extensions/gameplay/taxiPassengers`
+
+Each type can define:
+- **Fare tiers** (weighted ranges or explicit ranges)
+- **Tip breakdown** logic
+- **Seat and value ranges** (eligibility)
+- **Driver rating ranges** (eligibility)
+- **On-ride updates** to track rough driving, etc.
 
 ### Passenger Count Generation
 Uses **inverse weighting** - fewer passengers more likely:
@@ -84,8 +97,8 @@ Uses **inverse weighting** - fewer passengers more likely:
 - Based on available seating capacity (total seats - 1 for driver)
 
 ### Passenger Ratings
-- **Range**: 1.0 - 5.0 stars
-- **Based on**: Fare tier multiplier scaled to rating system
+- **Range**: 1.0 - 5.0 stars (per fare estimate)
+- **Based on**: Selected fare tier normalized within its range
 - **Display**: Shows passenger rating in job offer
 
 ### Vehicle Capacity Detection
@@ -187,6 +200,13 @@ Automatically calculates seating from vehicle configuration:
 - Integrates with vehicle history tracking
 - Affects vehicle marketplace value
 - Contributes to overall career progression
+
+## ⭐ Driver Rating System
+
+- **Persistent Rating**: 1.0–5.0 stars saved per career slot
+- **Inputs**: Ride roughness and speed factor via passenger-type formula
+- **Effects**: Influences which passenger types can appear
+- **Storage**: `career/rls_career/taxiRating.json` in your save slot
 
 ### **Performance Considerations**
 - System optimized for realistic taxi operations

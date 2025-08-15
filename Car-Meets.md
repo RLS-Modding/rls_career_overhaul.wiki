@@ -20,7 +20,7 @@ Car meets are scheduled community events where players can display their vehicle
 - **Generation Interval**: New meets every **30 minutes** (1800 seconds)
 - **Location Selection**: Random selection from available venues
 - **Time Assignment**: One of **4 preset time slots** throughout the day
-- **Event Type**: Currently all meets are "Showcase" events
+- **Meet Types**: "Showcase" and "Street Cruise"
 - **Preview Images**: Location-specific promotional images
 
 ### Meet Times
@@ -149,10 +149,17 @@ Upon arriving at a car meet:
 - **Status Update**: Marked as "arrived" in system
 
 ### **Phase 2: Participation**
-- **Duration**: Minimum **60 seconds** participation time
+- **Duration**: Showcase meets run **~60s**; Street Cruise meets run a short **~10s** showcase before cruising
 - **Social Atmosphere**: Observe AI vehicles and configurations
 - **Free Roaming**: Explore meet area and view other vehicles
 - **No Requirements**: Simply enjoy the automotive gathering
+
+### **Phase 2b: Cruise (Street Cruise only)**
+- **Route Guidance**: Green waypoints guide the cruise route
+- **Destination Logic**: Route targets a destination **2–20 km** from meet center
+- **Group Movement**: AI vehicles follow the planned path in-lane
+- **Traffic Reduction**: Ambient traffic temporarily reduced for cruising
+- **Arrival Check**: Reaching within **50m** of the route end advances the event
 
 ### **Phase 3: Departure**
 - **Departure Trigger**: After 60-second minimum participation
@@ -215,6 +222,7 @@ Upon arriving at a car meet:
 - **Smart Cleanup**: Distance-based vehicle removal
 - **Memory Management**: Proper cleanup of spawned vehicles
 - **Save Integration**: RSVP data persists across sessions
+- **Visibility Optimizations**: Vehicles toggle visibility based on line-of-sight
 
 ### Conflict Prevention
 - **Walking Mode**: Disabled during active walking
