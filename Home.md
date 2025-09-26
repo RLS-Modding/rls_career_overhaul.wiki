@@ -13,7 +13,7 @@ The RLS Career Overhaul mod significantly enhances BeamNG.drive's career mode by
 - **Car Meets & Social Features** for community engagement
 - **New Gameplay Modes** including Hardcore Mode
 
-**Current Version:** v2.4.2 (Compatible with BeamNG.drive 0.36.4)
+**Current Version:** v2.5 (Compatible with BeamNG.drive 0.37.5)
 
 ---
 
