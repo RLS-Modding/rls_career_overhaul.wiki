@@ -23,7 +23,7 @@ Back up your career saves first. Replace the old ZIP with the new one, keep only
 
 ## Additional maps
 
-RLS West Coast is included. Other maps may need both a separate map download and a matching career companion. Install compatible versions of both; see [Maps and Companions](Maps-and-Companions).
+RLS West Coast is included. Additional career maps include their career data in the map mod. Install a map version compatible with Overhaul; see [Maps](Maps).
 
 ## First load
 

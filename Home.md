@@ -22,7 +22,7 @@ Race, deliver, build cars and run businesses in a separate career mode with its 
 | Drive passengers or recover cars | [Taxi Work](Taxi-Work), [Repo Missions](Repo-Missions) |
 | Start a business | [Businesses](Businesses) |
 | Build a car collection | [Dealerships](Dealerships), [Marketplace](Marketplace), [Garage Space](Garage-Space) |
-| Race and explore | [Freeroam Events](Freeroam-Events), [Maps and Companions](Maps-and-Companions) |
+| Race and explore | [Freeroam Events](Freeroam-Events), [Maps](Maps) |
 | Understand costs and progress | [Money and Progression](Reward-System), [Insurance](Insurance) |
 | Work with police vehicles | [Police](Police), [Police Certification](Police-Certification) |
 

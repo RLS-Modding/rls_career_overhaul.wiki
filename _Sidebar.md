@@ -7,7 +7,7 @@
 - [Jobs and deliveries](Deliveries)
 - [Businesses](Businesses)
 - [Freeroam events](Freeroam-Events)
-- [Maps and companions](Maps-and-Companions)
+- [Maps](Maps)
 - [Dealerships](Dealerships)
 - [Marketplace](Marketplace)
 - [Vehicle values](Vehicle-Values)

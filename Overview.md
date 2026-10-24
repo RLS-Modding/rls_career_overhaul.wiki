@@ -12,7 +12,7 @@ RLS Career Overhaul adds a separate automotive career mode to BeamNG.drive. The 
 
 ## Separate saves and maps
 
-Overhaul has its own profile screen and saves. Older RLS careers can be imported as separate copies; the original stays in place. RLS West Coast is included, while other maps use compatible map companions where available.
+Overhaul has its own profile screen and saves. Older RLS careers can be imported as separate copies; the original stays in place. RLS West Coast is included, while additional career maps bundle their career data in the map mod.
 
 ## Phone and menus
 

@@ -19,7 +19,7 @@ Check [Phone and Controls](Phone-UI). Stop the car, close other computer screens
 
 ## Missing map content, textures or interactions
 
-Check map and companion compatibility. Disable other mods in a separate test profile, leaving required maps enabled. Custom level overrides can also change locations; back them up before removing them from a test profile.
+Check that your map version supports your Overhaul version. Disable other mods in a separate test profile, leaving required maps enabled. Custom level overrides can also change locations; back them up before removing them from a test profile.
 
 If stale resources are suspected, use BeamNG's launcher **Support Tools → Clear Cache**. Keep saves backed up; do not delete the entire user folder.
 
@@ -31,4 +31,4 @@ Record the activity, vehicles, traffic settings and whether the problem gets wor
 
 Search [existing issues](https://github.com/RLS-Modding/rls_career_overhaul/issues) first. Add useful details to a matching report when possible.
 
-Include versions, map/companions, new or migrated save, reproduction steps, expected and actual behaviour, screenshots/video and `beamng.log` from the affected session. Review logs for personal information before sharing. Keep a backup if a save is needed for reproduction.
+Include versions, map name and version, new or migrated save, reproduction steps, expected and actual behaviour, screenshots/video and `beamng.log` from the affected session. Review logs for personal information before sharing. Keep a backup if a save is needed for reproduction.
