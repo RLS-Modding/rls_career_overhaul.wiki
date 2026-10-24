@@ -10,7 +10,7 @@ Race, deliver, build cars and run businesses in a separate career mode with its 
 
 - [Download the latest release](https://github.com/RLS-Modding/rls_career_overhaul/releases/latest)
 - [Install and update](Installation)
-- [Import an older career](Saves-and-Migration)
+- [Import an older RLS career](Saves-and-Migration)
 - [Set up the phone and controls](Phone-UI)
 - [Troubleshooting and bug reports](Troubleshooting)
 

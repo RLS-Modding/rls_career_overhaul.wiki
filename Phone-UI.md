@@ -10,6 +10,8 @@ The phone brings jobs, finance, vehicles, property and utilities into one place.
 
 Existing custom bindings remain saved. You can also manage the shortcut through the phone’s **Controls** app. Read any conflict warning before replacing another action's input.
 
+If you skipped setup or cannot open the phone, use **Options → Controls**, search for **Toggle Phone**, and assign a key or controller button there.
+
 ## Install apps
 
 Open **App Store** from the phone home screen. Browse or search, open an app's details, then choose **GET** and **Install**. You do not need every app at once.
@@ -24,4 +26,4 @@ Use the displayed Back action to leave the current screen. Controller navigation
 
 Stop safely and close the garage/business computer first. The phone normally blocks opening above 5 mph and can close when you drive off; certain activities allow moving use. It is also blocked during some menus and transitions.
 
-If the shortcut still does nothing, check the phone’s Controls app and conflicting BeamNG bindings. Report your input device, binding, current screen and active job. Do not reset all your controls just to diagnose one shortcut.
+If the shortcut still does nothing, check **Options → Controls → Toggle Phone** and conflicting BeamNG bindings. Report your input device, binding, current screen and active job. Do not reset all your controls just to diagnose one shortcut.

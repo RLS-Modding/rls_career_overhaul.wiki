@@ -1,14 +1,17 @@
 # Saves and migration
 
-Overhaul v2.8.0 uses separate career saves. Back up your saves before updating or importing.
+Overhaul v2.8.0 uses separate career saves. Back up your saves before updating or importing. The importer supports older **RLS career saves**; stock-only careers are not eligible.
 
 ## Import an older career
 
-1. Launch the BeamNG profile containing the older save.
-2. Open the Overhaul profile screen.
-3. Find the detected older career and choose **Create migrated copy**.
-4. Review the migration summary and open the new Overhaul career.
-5. Check your money, vehicles and storage before continuing your main playthrough.
+1. Launch the BeamNG profile containing the older RLS save.
+2. Open the Overhaul profile screen and choose **Load** on the detected older career.
+3. Read the **Compatibility report**, then choose **Continue**.
+4. Under **Choose what to keep**, review the available keep/cash-out choices, name the copy and acknowledge the selected changes.
+5. Choose **Create migrated copy**, review the result, then **Load migrated copy**.
+6. Check your money, vehicles and storage before continuing your main playthrough.
+
+Some older saves offer cash-out choices for vehicles, parts and garages. Review what will be kept, sold or quarantined before confirming. These changes apply to the copied save; the original stays untouched.
 
 The import creates a separate career and keeps the original. It is not a reason to delete or overwrite your old save.
 

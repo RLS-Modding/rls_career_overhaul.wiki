@@ -19,7 +19,7 @@ If you use multiple profiles or a launcher, install into the user folder for the
 
 ## Update an existing installation
 
-Back up your career saves first. Replace the old ZIP with the new one, keep only one Overhaul version enabled, and restart the game. Follow [Saves and Migration](Saves-and-Migration) for an older career.
+Back up your career saves first. Replace the old ZIP with the new one, keep only one Overhaul version enabled, and restart the game. Follow [Saves and Migration](Saves-and-Migration) for an older RLS career.
 
 ## Additional maps
 
