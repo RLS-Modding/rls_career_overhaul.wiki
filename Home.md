@@ -1,6 +1,6 @@
 # RLS Career Overhaul
 
-**v2.8.0 Public Release · BeamNG.drive 0.40.3**
+**v2.8.1 Public Release · BeamNG.drive 0.40.3**
 
 Race, deliver, build cars and run businesses in a separate career mode with its own saves and RLS West Coast map.
 
@@ -26,14 +26,14 @@ Race, deliver, build cars and run businesses in a separate career mode with its 
 | Understand costs and progress | [Money and Progression](Reward-System), [Insurance](Insurance) |
 | Work with police vehicles | [Police](Police), [Police Certification](Police-Certification) |
 
-## In v2.8.0
+## In v2.8.1
 
-- Separate Overhaul careers and copied-save migration.
-- Wallet, financial history and Logbook History.
-- Updated phone apps, controller navigation and shortcut setup.
-- Better jobs, vehicle storage, businesses and map travel.
-- Four autosaves and improved save recovery.
-- Less background work and lighter menus.
-- Refreshed Dakar controls and a smoother compass.
+- Motorsport Events: sanctioned drag weekends at Alder with qualifying, elimination brackets and betting.
+- Car Meets with No Prep Knights pink-slip challenges against five West Coast bosses.
+- Fuel & Ignition tuning with saved maps, new fuels and separate tank filling.
+- Drag tires, Racing Team dyno and refuelling, and build export from the garage computer.
+- Smarter Job Broker routing and reachable BeamEats drop-offs.
+- Drift Playground, Notification Center and gradual weather changes.
+- Fixes for racing, cars, jobs, garages, menus and saves.
 
-[Full changelog and downloads](https://github.com/RLS-Modding/rls_career_overhaul/releases/tag/v2.8.0).
+[Full changelog and downloads](https://github.com/RLS-Modding/rls_career_overhaul/releases/tag/v2.8.1).

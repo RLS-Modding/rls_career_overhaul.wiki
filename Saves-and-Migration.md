@@ -1,6 +1,6 @@
 # Saves and migration
 
-Overhaul v2.8.0 uses separate career saves. Back up your saves before updating or importing. The importer supports older **RLS career saves**; stock-only careers are not eligible.
+Overhaul v2.8.1 uses separate career saves. Back up your saves before updating or importing. The importer supports older **RLS career saves**; stock-only careers are not eligible.
 
 ## Import an older career
 
@@ -23,7 +23,7 @@ Do not manually move individual vehicle or money files between careers. Owners a
 
 ## Autosaves and recovery
 
-v2.8.0 keeps four rotating autosaves and checks for valid checkpoints. Keep an external backup as well. If a load fails, preserve the save and log before experimenting; report what happened immediately before the last successful save.
+Since v2.8.0, Overhaul keeps four rotating autosaves and checks for valid checkpoints. In v2.8.1, failed saves report errors. Keep an external backup as well. If a load fails, preserve the save and log before experimenting; report what happened immediately before the last successful save.
 
 ## The update intro
 

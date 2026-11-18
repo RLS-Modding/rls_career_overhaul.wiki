@@ -13,7 +13,7 @@ Circuit laps, point-to-point runs and score-based events do not share identical 
 
 ## Dakar
 
-Compatible map courses use the shared Dakar system. v2.8.0 updates the controls and section layout and smooths compass heading updates. The map must include a course; the shared system does not add one to every map.
+Compatible map courses use the shared Dakar system. v2.8.0 updated the controls and section layout and smoothed compass heading updates. The map must include a course; the shared system does not add one to every map.
 
 ## Drag and tractor pulling
 

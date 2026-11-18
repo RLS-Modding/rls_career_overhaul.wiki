@@ -1,10 +1,10 @@
 # Install and update
 
-These instructions are for **Overhaul v2.8.0 on BeamNG.drive 0.40.3**.
+These instructions are for **Overhaul v2.8.1 on BeamNG.drive 0.40.3**.
 
 ## Download
 
-Open [Releases](https://github.com/RLS-Modding/rls_career_overhaul/releases/latest) and download **rls_career_overhaul_v2.8.0.zip** under Assets. You do not need GitHub's Source code downloads or a source build.
+Open [Releases](https://github.com/RLS-Modding/rls_career_overhaul/releases/latest) and download **rls_career_overhaul_v2.8.1.zip** under Assets. You do not need GitHub's Source code downloads or a source build.
 
 ## Install
 

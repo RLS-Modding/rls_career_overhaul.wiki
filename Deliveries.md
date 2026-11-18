@@ -1,6 +1,6 @@
 # Jobs and deliveries
 
-v2.8.0 offers several work paths. The available work depends on your progress, map and equipment.
+v2.8.1 offers several work paths. The available work depends on your progress, map and equipment.
 
 ## Find work
 
@@ -18,4 +18,4 @@ Cargo needs compatible capacity, not just an empty vehicle. Parcels, cash, fluid
 
 Follow the pickup/drop-off route and stop in the marked interaction area. Check the delivery summary for the amount actually paid. If the board is stuck, preserve the log and note the cargo type, facility and active job; repeated acceptance or abandoning other loads can make diagnosis harder.
 
-v2.8.0 improves saved progress, staged pickups, fluid quantities and My Loads grouping.
+v2.8.0 improved saved progress, staged pickups, fluid quantities and My Loads grouping. In v2.8.1, Job Broker routes new loads, keeps pickups visible and clears finished stops.

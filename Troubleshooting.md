@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Start with the exact **BeamNG version, Overhaul version and active user folder/profile**. v2.8.0 targets BeamNG.drive 0.40.3.
+Start with the exact **BeamNG version, Overhaul version and active user folder/profile**. v2.8.1 targets BeamNG.drive 0.40.3.
 
 ## Missing Overhaul menu or features
 

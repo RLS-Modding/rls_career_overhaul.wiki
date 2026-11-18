@@ -1,6 +1,6 @@
 # Overview
 
-RLS Career Overhaul adds a separate automotive career mode to BeamNG.drive. The current public release is **v2.8.0 for BeamNG.drive 0.40.3**.
+RLS Career Overhaul adds a separate automotive career mode to BeamNG.drive. The current public release is **v2.8.1 for BeamNG.drive 0.40.3**.
 
 ## Build your career
 

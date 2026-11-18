@@ -1,6 +1,6 @@
 # Phone and controls
 
-The phone brings jobs, finance, vehicles, property and utilities into one place. In v2.8.0 you choose the shortcut instead of relying on a fixed default key.
+The phone brings jobs, finance, vehicles, property and utilities into one place. Since v2.8.0 you choose the shortcut instead of relying on a fixed default key.
 
 ## Set your phone shortcut
 
